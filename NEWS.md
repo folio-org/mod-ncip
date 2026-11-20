@@ -1,3 +1,6 @@
+## 1.17.5 2026-12-15
+* [MODNCIP-107](https://folio-org.atlassian.net/browse/MODNCIP-107) Add DeployConfig.json (ADR-0013 Configuration Management)
+
 ## 1.17.4 2026-11-20
 * [MODNCIP-111](https://folio-org.atlassian.net/browse/MODNCIP-111) Fix RequestItem identifiers and bibliographic scope handling
   * For non-title requests, `ItemId` is now used as the item barcode and takes precedence over the bibliographic HRID
