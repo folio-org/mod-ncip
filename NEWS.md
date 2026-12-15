@@ -1,4 +1,6 @@
 ## 1.18.0 IN PROGRESS
+
+## 1.17.5 2026-12-15
 * [MODNCIP-107](https://folio-org.atlassian.net/browse/MODNCIP-107) Add DeployConfig.json (ADR-0013 Configuration Management)
 
 ## 1.17.4 2026-11-20
